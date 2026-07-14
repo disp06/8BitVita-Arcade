@@ -1,0 +1,17 @@
+8BitVita-Arcade:
+  attributes: 0
+  version:
+    major: 1
+    minor: 1
+  main:
+    start: module_start
+    stop: module_stop
+  modules:
+    8BitVitaArcadeDebug:
+      syscall: true
+      functions:
+        - GetPidVid
+        - GetBuff
+        - SetSwapStatus
+        - GetSwapStatus
+        - GetPortBuff

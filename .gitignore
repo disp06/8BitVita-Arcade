@@ -1,0 +1,13 @@
+# Build artifacts (the prebuilt plugin is committed at repo root)
+build/
+
+# Object files
+*.o
+*.obj
+
+# Vita SDK (installed locally, never committed)
+vitasdk/
+
+# Secrets / credentials
+*.token
+.env
